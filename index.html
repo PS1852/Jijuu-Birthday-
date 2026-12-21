@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Jijuu! 🎂✨ | A Special Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background ambient glow & confetti canvas -->
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+  <div class="ambient-orb orb-3" aria-hidden="true"></div>
+
+  <!-- Intro / Gift Gate -->
+  <section id="intro-screen" class="intro-screen">
+    <div class="intro-card glass-card">
+      <div class="badge-pill">✨ Special Birthday Edition ✨</div>
+      <div class="gift-icon" aria-hidden="true">🎁</div>
+      <h1 class="intro-title">
+        Happy Birthday, <span class="gold-text">Jijuu!</span>
+      </h1>
+      <p class="intro-subtitle">
+        Aapke liye ek chhota sa, dil se banaya hua surprise hai…<br />
+        Pehle ek birthday edit, aur uske baad ek <strong>special surprise</strong>! 💫
+      </p>
+      <button id="open-surprise-btn" class="btn-primary pulse-glow">
+        <span>Open Your Surprise</span>
+        <span class="btn-arrow">→</span>
+      </button>
+      <p class="tiny-note">Turn up your volume for the best experience 🔊</p>
+    </div>
+  </section>
+
+  <!-- Main Experience -->
+  <main id="main-content" class="main-content hidden">
+    <!-- Hero Header -->
+    <header class="hero-header">
+      <div class="badge-pill">🎂 Celebrating Our Favorite Person</div>
+      <h1 class="hero-title">
+        Happy Birthday <span class="gold-text">Jijuu</span> 🎉
+      </h1>
+      <p class="hero-lead">
+        Wishing the happiest birthday to the guy who brings so much warmth,
+        laughter, and happiness into Didi’s life — and ours too!
+      </p>
+    </header>
+
+    <!-- CHAPTER 1: Birthday Video Edit -->
+    <section id="chapter-1" class="chapter-section">
+      <div class="chapter-label">Part 01 · The Birthday Edit</div>
+      <h2 class="section-title">Sabse Pehle, Aapke Liye Ek Special Edit 🎬</h2>
+
+      <div class="video-card glass-card">
+        <div class="video-frame">
+          <video
+            id="video-birthday"
+            class="video-player"
+            controls
+            playsinline
+            preload="metadata"
+            poster=""
+          >
+            <source src="videos/jiju-birthday.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+
+          <!-- Graceful Placeholder shown only if video file isn't added yet -->
+          <div id="placeholder-birthday" class="video-placeholder hidden">
+            <div class="placeholder-inner">
+              <div class="placeholder-icon">🎞️</div>
+              <h3>Jiju Birthday Edit</h3>
+              <p>
+                Video is being polished right now! Drop
+                <code>videos/jiju-birthday.mp4</code> here and it will play
+                automatically.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="message-box">
+          <p class="script-accent">Dil se birthday wishes...</p>
+          <p class="heartfelt-text">
+            Happy Birthday Jijuu! 🥳 Aap sirf Didi ki khushi nahi, ab humari
+            poori family ka ek bahut special hissa ho. Hamesha aise hi
+            muskurate raho, healthy raho, aur life mein har wo cheez achieve
+            karo jo aapne kabhi sapne mein bhi sochi ho! 🌟
+          </p>
+          <div class="wish-chips">
+            <span class="chip">🎂 Endless Happiness</span>
+            <span class="chip">🚀 Big Success</span>
+            <span class="chip">🧿 Stay Blessed Always</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Surprise Transition Trigger -->
+      <div class="surprise-bridge">
+        <p class="bridge-hint" id="bridge-hint">
+          Video dekh liya? Ab asli surprise baaki hai… 👀✨
+        </p>
+        <button id="reveal-couple-btn" class="btn-surprise">
+          <span>🎁 Wait… Ek Aur Surprise Hai! Click Here</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: Best Couple Surprise Video -->
+    <section id="chapter-2" class="chapter-section locked-surprise">
+      <div class="chapter-label rose-label">Part 02 · The Surprise Edit 💕</div>
+      <h2 class="section-title">
+        To The <span class="rose-text">Best Couple</span> Ever 🧿✨
+      </h2>
+      <p class="section-subtitle">
+        Kyunki aapka birthday adhura lagta agar aap dono ki khoobsurat jodi ka
+        celebration na hota!
+      </p>
+
+      <div class="video-card glass-card rose-glow">
+        <div class="video-frame">
+          <video
+            id="video-couple"
+            class="video-player"
+            controls
+            playsinline
+            preload="metadata"
+          >
+            <source src="videos/best-couple.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+
+          <!-- Graceful Placeholder shown only if video file isn't added yet -->
+          <div id="placeholder-couple" class="video-placeholder hidden">
+            <div class="placeholder-inner">
+              <div class="placeholder-icon">💑</div>
+              <h3>Best Couple Surprise Edit</h3>
+              <p>
+                Couple edit is being prepared! Drop
+                <code>videos/best-couple.mp4</code> here and it will play
+                automatically.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Heartfelt Letter & Lots of Wishes -->
+      <article class="letter-card glass-card">
+        <div class="letter-header">
+          <span class="letter-icon">💌</span>
+          <div>
+            <h3 class="letter-title">Dil Se Ek Chhoti Si Baat…</h3>
+            <p class="letter-sub">For Jijuu &amp; Didi Ji ❤️</p>
+          </div>
+        </div>
+
+        <div class="letter-body">
+          <p>
+            <strong>Jijuu,</strong> hope aap humari <strong>Didi ji</strong> ka
+            hamesha aise hi dhyaan rakho — unki har chhoti-chhoti khushi, unki
+            har muskaan, unke nakhre, aur unke har sapne ka khayal rakhna! 💕
+            Wo bahut special hain, aur aapke saath wo aur bhi zyada khush
+            rehti hain — aur sach bolun toh hum sab ko yeh dekh kar bahut
+            achha lagta hai.
+          </p>
+
+          <p>
+            <strong>And please take care of yourself too!</strong> Apni health,
+            apne dreams, aur apni smile ka bhi poora dhyaan rakhna — kyunki jab
+            aap dono khush aur healthy rehte ho, tabhi aapki jodi sabse best
+            lagti hai! ✨
+          </p>
+
+          <p>
+            <strong>Touchwood! 🧿</strong> Kisi ki nazar na lage aap dono ko.
+            Chahe chhoti-moti ladai ho ya late-night long drives, bina wajah ki
+            hansi ho ya mushkil waqt — bas hamesha ek dusre ka haath thaame
+            rakhna.
+          </p>
+
+          <blockquote class="blessing-quote">
+            “God bless you both with endless love, unbreakable understanding,
+            peaceful mornings, crazy adventures, and a lifetime of togetherness.
+            Always cheering for you two!” 🙏💖
+          </blockquote>
+        </div>
+
+        <!-- Interactive Blessings / Wishes Grid -->
+        <div class="promises-grid">
+          <div class="promise-item">
+            <span class="promise-emoji">🤗</span>
+            <h4>Didi Ka Dhyaan</h4>
+            <p>Hamesha unhe hasate rehna aur kabhi udaas mat hone dena!</p>
+          </div>
+          <div class="promise-item">
+            <span class="promise-emoji">💪</span>
+            <h4>Take Care of You Too</h4>
+            <p>Apna bhi poora khayal rakhna — time pe khana, rest &amp; zero stress!</p>
+          </div>
+          <div class="promise-item">
+            <span class="promise-emoji">🧿</span>
+            <h4>Nazar Na Lage</h4>
+            <p>Duniya ki saari khushiyan aur duayein hamesha aap dono ke saath!</p>
+          </div>
+          <div class="promise-item">
+            <span class="promise-emoji">🥂</span>
+            <h4>Forever &amp; Always</h4>
+            <p>Best couple today, tomorrow, and for every year to come!</p>
+          </div>
+        </div>
+
+        <!-- Interactive Love Button -->
+        <div class="blessings-action">
+          <button id="send-love-btn" class="btn-primary rose-btn">
+            <span>💖 Tap to Shower Blessings &amp; Love 🧿</span>
+          </button>
+          <p id="blessing-toast" class="blessing-toast" aria-live="polite"></p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="site-footer">
+      <p>Made with ❤️, prayers &amp; lots of excitement for Jijuu’s Birthday</p>
+      <p class="footer-sign script-accent">God Bless You Both Always ✨</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
